@@ -9,12 +9,13 @@ I believe the best way to learn is to get hands-on — try something unfamiliar,
 I may be at the beginning of my journey, but I'm serious about where I want to go and the work I'm willing to put in to get there.
 
 **My philosophy:** Learn with curiosity. Build with purpose. Grow through experience.
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## 🧰 My Tech Toolkit
 
 - **Languages:** Python · C · C++
 - **Tools:** Git · GitHub · VS Code
 - **Project Experience:** Streamlit · SQLite
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 🪄 Things I've Brought to Life
 
@@ -30,6 +31,7 @@ Built to bring internship applications, skill goals, and learning activities tog
 **Under the hood:** Python · Streamlit · SQLite
 
 🔗 **[Take a look at My Next Chapter](https://github.com/ShreeByteAura/My-Next-Chapter)**
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 🎓 Learning & Certifications
 
@@ -39,6 +41,7 @@ Built to bring internship applications, skill goals, and learning activities tog
 - **Cisco – Python Essentials 1**  
   Built a foundation in Python programming through Cisco's course.
 
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
   ## 🌍 Beyond What I Know
 
@@ -49,6 +52,8 @@ Built to bring internship applications, skill goals, and learning activities tog
 - 🚀 Always open to opportunities that help me learn, create, and grow.
 
 *I don't want to limit myself to what I already know. There's always something new worth exploring.*
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## ✨ Let's Create Something Meaningful
 
