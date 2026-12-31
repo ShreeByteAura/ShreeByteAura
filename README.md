@@ -40,5 +40,16 @@ Built to bring internship applications, skill goals, and learning activities tog
   Built a foundation in Python programming through Cisco's course.
 
 
+  ## 🌍 Beyond What I Know
+
+- 🔍 Exploring different corners of technology and discovering what excites me.
+- 🧩 Challenging myself with new concepts, ideas, and problem-solving experiences.
+- 🤖 Curious to learn more about AI, Machine Learning, and emerging technologies.
+- 🛠️ Experimenting with tools and turning ideas into hands-on projects.
+- 🚀 Always open to opportunities that help me learn, create, and grow.
+
+*I don't want to limit myself to what I already know. There's always something new worth exploring.*
+
+
 
 
