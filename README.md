@@ -10,3 +10,11 @@ I may be at the beginning of my journey, but I'm serious about where I want to g
 
 **My philosophy:** Learn with curiosity. Build with purpose. Grow through experience.
 
+## 🧰 My Tech Toolkit
+
+- **Languages:** Python · C · C++
+- **Tools:** Git · GitHub · VS Code
+- **Project Experience:** Streamlit · SQLite
+
+
+
