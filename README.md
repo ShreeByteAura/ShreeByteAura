@@ -31,6 +31,14 @@ Built to bring internship applications, skill goals, and learning activities tog
 
 🔗 **[Take a look at My Next Chapter](https://github.com/ShreeByteAura/My-Next-Chapter)**
 
+## 🎓 Learning & Certifications
+
+- **NPTEL – R Programming**  
+  Successfully completed the course with a score of 79%.
+
+- **Cisco – Python Essentials 1**  
+  Built a foundation in Python programming through Cisco's course.
+
 
 
 
