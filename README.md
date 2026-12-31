@@ -60,7 +60,7 @@ Whether it's sharing ideas, exploring opportunities, or building something inter
 
 📬 **Find me around the web:**
 
-- 💼 [LinkedIn](linkedin.com/in/shree-pon-akshayaa-c-k-b512613b4)
+- 💼 [LinkedIn](https://www.linkedin.com/in/shree-pon-akshayaa-c-k-b512613b4)
 - 🧑‍💻 [GitHub](https://github.com/ShreeByteAura)
 - 📧 [Email](mailto:shreeponakshayaack24@gmail.com)
 
