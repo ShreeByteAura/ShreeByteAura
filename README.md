@@ -39,9 +39,9 @@ Built to bring internship applications, skill goals, and learning activities tog
   Successfully completed the course with a score of 79%.
 
 - **Cisco – Python Essentials 1**  
-  Built a foundation in Python programming through Cisco's course.
+  Completed the course and earned a Statement of Achievement.
 
-  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
   ## 🌍 Beyond What I Know
 
@@ -69,8 +69,7 @@ Whether it's sharing ideas, exploring opportunities, or building something inter
 - 🧑‍💻 [GitHub](https://github.com/ShreeByteAura)
 - 📧 [Email](mailto:shreeponakshayaack24@gmail.com)
 
-*D
-ifferent perspectives. New ideas. Endless possibilities.*
+*Different perspectives. New ideas. Endless possibilities.*
 
 
 
