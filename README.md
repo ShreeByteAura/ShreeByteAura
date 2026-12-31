@@ -16,5 +16,21 @@ I may be at the beginning of my journey, but I'm serious about where I want to g
 - **Tools:** Git · GitHub · VS Code
 - **Project Experience:** Streamlit · SQLite
 
+## 🪄 Things I've Brought to Life
+
+### 📖 My Next Chapter
+*Because keeping track of where you're going matters just as much as getting there.*
+
+A project that started with a simple thought: what if managing my career journey could be a little less scattered and a lot more organised?
+
+That's how **My Next Chapter** came to life!
+
+Built to bring internship applications, skill goals, and learning activities together in one place, it turns everyday career preparation into something easier to manage.
+
+**Under the hood:** Python · Streamlit · SQLite
+
+🔗 **[Take a look at My Next Chapter](https://github.com/ShreeByteAura/My-Next-Chapter)**
+
+
 
 
